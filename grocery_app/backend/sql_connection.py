@@ -5,8 +5,8 @@ def get_sql_connection():
     print("Opening MySQL connection")
     connection = mysql.connector.connect(
         host="localhost",
-        user="root",
-        password="aarsh@hp30",
+        user="username",
+        password="password",
         database="grocery"
     )
     return connection
